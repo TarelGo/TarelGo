@@ -1,14 +1,15 @@
 <div align="center">
 
-# TarelGo
+<img src="tarelgo-header.png" alt="TarelGo" width="100%" />
 
-**Lightweight, self-hosted infrastructure for Solana.**
+<br />
+<br />
 
 [![MIT License](https://img.shields.io/badge/license-MIT-22c55e?style=for-the-badge&labelColor=050810)](https://github.com/TarelGo/tarelgo-aia/blob/main/LICENSE)
 [![Products](https://img.shields.io/badge/products-4-22c55e?style=for-the-badge&labelColor=050810)](#products)
 [![Website](https://img.shields.io/badge/tarelgo.com-22c55e?style=for-the-badge&labelColor=050810&logo=googlechrome&logoColor=white)](https://tarelgo.com)
 
-Token-gated auth · AI agent orchestration · Payments · CAPTCHA
+**Token-gated auth · AI agent orchestration · Payments · CAPTCHA**
 
 **Thin kernel. Thick plugins. No Docker.**
 
