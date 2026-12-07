@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="tarelgo-header.png" alt="TarelGo" width="100%" />
+<img src="tarelgo-header-new.png" alt="TarelGo" width="100%" />
 
 <br />
 <br />
